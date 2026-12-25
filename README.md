@@ -1,6 +1,6 @@
-# LaraLabs Tools Desktop
+# Laralabs Tools Desktop
 
-Aplicativo desktop gratuito e multiplataforma (**Windows**, **Linux** e **macOS**) para acessar toda a suíte **LaraLabs Tools** em janelas nativas com **login único (SSO)** compartilhado.
+Aplicativo desktop gratuito e multiplataforma (**Windows**, **Linux** e **macOS**) para acessar toda a suíte **Laralabs Tools** em janelas nativas com **login único (SSO)** compartilhado.
 
 ## Download
 
@@ -22,19 +22,19 @@ Baixe a versão mais recente na página oficial de releases:
 
 ## Instruções para a primeira execução
 
-Como o **LaraLabs Tools** é um projeto gratuito e os instaladores ainda não possuem assinatura digital paga, o Windows e o macOS podem exibir um aviso padrão de segurança na primeira vez que você abrir o arquivo. Esse procedimento só precisa ser feito **uma única vez**:
+Como o **Laralabs Tools** é um projeto gratuito e os instaladores ainda não possuem assinatura digital paga, o Windows e o macOS podem exibir um aviso padrão de segurança na primeira vez que você abrir o arquivo. Esse procedimento só precisa ser feito **uma única vez**:
 
 ### Windows (SmartScreen)
 1. Execute o arquivo `.exe` baixado.
 2. Caso apareça a tela azul *"O Windows protegeu o computador"*, clique em **Mais informações**.
 3. Clique em **Executar assim mesmo** e siga o instalador normalmente.
-4. Após instalado, todos os 9 aplicativos ficarão disponíveis em **Menu Iniciar → LaraLabs Tools** e abrirão normalmente sem novos avisos.
+4. Após instalado, todos os 9 aplicativos ficarão disponíveis em **Menu Iniciar → Laralabs Tools** e abrirão normalmente sem novos avisos.
 
 ### macOS (Gatekeeper)
-1. Abra o arquivo `.dmg` e arraste o **LaraLabs Tools** para a pasta **Aplicativos**.
+1. Abra o arquivo `.dmg` e arraste o **Laralabs Tools** para a pasta **Aplicativos**.
 2. Ao abrir pela primeira vez, se o macOS avisar que o aplicativo é de um desenvolvedor não identificado:
    - Feche o aviso e abra **Ajustes do Sistema → Privacidade e Segurança**.
-   - Role até a seção **Segurança** e clique em **Abrir Mesmo Assim** ao lado de *LaraLabs Tools*.
+   - Role até a seção **Segurança** e clique em **Abrir Mesmo Assim** ao lado de *Laralabs Tools*.
 3. Confirme com sua senha ou Touch ID. Nas próximas vezes o aplicativo abrirá diretamente.
 
 ### Linux
@@ -54,7 +54,7 @@ Como o **LaraLabs Tools** é um projeto gratuito e os instaladores ainda não po
 
 Ao instalar, você tem acesso a toda a suíte em janelas independentes e com sessão sincronizada via **Identity**:
 
-- **LaraLabs Identity (Hub)** — [identity.laralabs.dev](https://identity.laralabs.dev)
+- **Laralabs Identity (Hub)** — [identity.laralabs.dev](https://identity.laralabs.dev)
 - **Boxes** — [boxes.laralabs.dev](https://boxes.laralabs.dev)
 - **Central** — [central.laralabs.dev](https://central.laralabs.dev)
 - **Crayon** — [crayon.laralabs.dev](https://crayon.laralabs.dev)
@@ -65,5 +65,5 @@ Ao instalar, você tem acesso a toda a suíte em janelas independentes e com ses
 - **Thoth** — [thoth.laralabs.dev](https://thoth.laralabs.dev)
 
 ### Dicas de uso
-- **Atalho rápido na bandeja (Tray):** clique no ícone do LaraLabs Tools perto do relógio (ou com o botão direito no ícone do Dock no macOS) para alternar rapidamente entre qualquer um dos 9 aplicativos.
+- **Atalho rápido na bandeja (Tray):** clique no ícone do Laralabs Tools perto do relógio (ou com o botão direito no ícone do Dock no macOS) para alternar rapidamente entre qualquer um dos 9 aplicativos.
 - **Sempre atualizado:** os aplicativos carregam diretamente a versão de produção em `*.laralabs.dev`, então novidades e correções aparecem automaticamente sem precisar reinstalar.
