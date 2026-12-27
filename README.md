@@ -12,11 +12,11 @@ Baixe a versão mais recente na página oficial de releases:
 
 | Sistema Operacional | Arquivo na Release | Observação |
 | :--- | :--- | :--- |
-| **Windows** (64-bit) | `LaraLabs-Tools-Setup-*.exe` | Instalador completo — cria os 9 atalhos no Menu Iniciar. |
+| **Windows** (64-bit) | `Laralabs-Tools-Setup-*.exe` | Instalador completo — cria os 9 atalhos no Menu Iniciar. |
 | **Linux** (Ubuntu / Debian / Mint) | `laralabs-tools-desktop_*_amd64.deb` | Instala os 9 atalhos automaticamente no menu de aplicativos. |
-| **Linux** (outras distros) | `LaraLabs-Tools-*.AppImage` | Executável portátil (não precisa instalar). |
-| **macOS** (Apple Silicon — M1/M2/M3/M4) | `LaraLabs-Tools-*-arm64.dmg` | Arraste o app para a pasta **Aplicativos**. |
-| **macOS** (Intel) | `LaraLabs-Tools-*-x64.dmg` | Arraste o app para a pasta **Aplicativos**. |
+| **Linux** (outras distros) | `Laralabs-Tools-*.AppImage` | Executável portátil (não precisa instalar). |
+| **macOS** (Apple Silicon — M1/M2/M3/M4) | `Laralabs-Tools-*-arm64.dmg` | Arraste o app para a pasta **Aplicativos**. |
+| **macOS** (Intel) | `Laralabs-Tools-*-x64.dmg` | Arraste o app para a pasta **Aplicativos**. |
 
 ---
 
@@ -44,8 +44,8 @@ Como o **Laralabs Tools** é um projeto gratuito e os instaladores ainda não po
   ```
 - **AppImage:** dê permissão de execução ao arquivo antes de abrir:
   ```bash
-  chmod +x LaraLabs-Tools-*.AppImage
-  ./LaraLabs-Tools-*.AppImage
+  chmod +x Laralabs-Tools-*.AppImage
+  ./Laralabs-Tools-*.AppImage
   ```
 
 ---
